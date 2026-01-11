@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\services\\appproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\services\\appproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\dal\\managementapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\dal\\managementapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\models\\appproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\models\\appproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|c:\\users\\tagforaz\\desktop\\pb306\\consoleapp4\\consoleapp4\\migrations\\20250928130130_classiescreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE269D49-6B00-4A3D-A3A1-336DE684A289}|ConsoleApp4\\ConsoleApp4.csproj|solutionrelative:consoleapp4\\migrations\\20250928130130_classiescreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagementApplication.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\DAL\\ManagementApplication.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\DAL\\ManagementApplication.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\DAL\\ManagementApplication.cs",
+              "RelativeToolTip": "ConsoleApp4\\DAL\\ManagementApplication.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAswIUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T10:42:15.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\AppProductService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Services\\AppProductService.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\AppProductService.cs",
+              "RelativeToolTip": "ConsoleApp4\\Services\\AppProductService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:29:56.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Order.cs",
+              "RelativeToolTip": "ConsoleApp4\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:16:53.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Program.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Program.cs",
+              "RelativeToolTip": "ConsoleApp4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:15:27.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\OrderService.cs",
+              "RelativeToolTip": "ConsoleApp4\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:30:18.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\UserService.cs",
+              "RelativeToolTip": "ConsoleApp4\\Services\\UserService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:29:17.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\User.cs",
+              "RelativeToolTip": "ConsoleApp4\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:16:10.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompanyService.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\CompanyService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Services\\CompanyService.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Services\\CompanyService.cs",
+              "RelativeToolTip": "ConsoleApp4\\Services\\CompanyService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:29:40.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Company.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Models\\Company.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Company.cs",
+              "RelativeToolTip": "ConsoleApp4\\Models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:15:50.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\AppProduct.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Models\\AppProduct.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\AppProduct.cs",
+              "RelativeToolTip": "ConsoleApp4\\Models\\AppProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:16:34.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "ConsoleApp4\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:18:06.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "ConsoleApp4\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:30:44.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250928130130_ClassiesCreated.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Migrations\\20250928130130_ClassiesCreated.cs",
+              "RelativeDocumentMoniker": "ConsoleApp4\\Migrations\\20250928130130_ClassiesCreated.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\ConsoleApp4\\ConsoleApp4\\Migrations\\20250928130130_ClassiesCreated.cs",
+              "RelativeToolTip": "ConsoleApp4\\Migrations\\20250928130130_ClassiesCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:01:31.086Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
